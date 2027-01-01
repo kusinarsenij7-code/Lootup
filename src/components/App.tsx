@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import { useState } from 'react';
 
 export function App() {
   const [bal, setBal] = useState(50);
